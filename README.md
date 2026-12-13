@@ -4,6 +4,9 @@
 
 兩款遊戲各自儲存設定、介面位置與翻譯。可調整字級、大小及配色，並支援資料同步、自動更新與荒野網頁觀戰。
 
+### Monster Hunter Wilds Ascendance Beta test 專用版下載
+- [SmartHunter-Monster.Hunter.Wilds.Ascendance.Beta.test-2026.12.13.9.zip](https://github.com/dragonyue0417/SmartHunter/releases/download/MHWA_OBT/SmartHunter-Monster.Hunter.Wilds.Ascendance.Beta.test-2026.12.13.9.zip)
+
 ## 安裝與使用
 
 1. 使用 Windows x64，並安裝 [.NET Framework 4.8](https://dotnet.microsoft.com/download/dotnet-framework/net48)。
